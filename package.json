@@ -1,8 +1,8 @@
 {
   "name": "giky-cli",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
-  "description": "Official zero-dependency CLI and local non-blocking Stdio MCP server for Giky API (gikyapi.com) \u2014 54 live AI image, video, and music models.",
+  "description": "Official zero-dependency CLI and local non-blocking Stdio MCP server for Giky API (gikyapi.com) — 54 live AI image, video, and music models.",
   "license": "MIT",
   "homepage": "https://gikyapi.com/docs/client-libraries/",
   "repository": {
