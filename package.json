@@ -1,0 +1,52 @@
+{
+  "name": "giky-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Official zero-dependency CLI and local non-blocking Stdio MCP server for Giky API (gikyapi.com) \u2014 54 live AI image, video, and music models.",
+  "license": "MIT",
+  "homepage": "https://gikyapi.com/docs/client-libraries/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GikyAPI/giky-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GikyAPI/giky-cli/issues"
+  },
+  "author": {
+    "name": "Giky API",
+    "email": "support@gikyapi.com",
+    "url": "https://gikyapi.com/"
+  },
+  "bin": {
+    "giky": "./giky-cli.mjs"
+  },
+  "files": [
+    "giky-cli.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test ./test.mjs"
+  },
+  "keywords": [
+    "giky",
+    "gikyapi",
+    "ai-video-api",
+    "ai-image-api",
+    "seedance",
+    "seedance-2.5",
+    "kling-4.0",
+    "nano-banana-3",
+    "happy-wan",
+    "mcp",
+    "mcp-server",
+    "cli",
+    "claude-code",
+    "cursor",
+    "codex"
+  ],
+  "dependencies": {}
+}
